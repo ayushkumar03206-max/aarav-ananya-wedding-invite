@@ -69,7 +69,7 @@ h1,h2{font-family:"Cinzel Decorative",serif;font-weight:700;line-height:1.08;mar
   <div style="width:100%">
    <div class="acts"><button id="dec"><b style="background:#ef4444">✕</b>Decline</button><button id="rem"><b>⏰</b>Remind me</button></div>
    <div id="toast"></div>
-   <div class="track" id="track"><span>slide to answer →</span><div class="knob" id="knob" tabindex="0" role="button" aria-label="Slide to answer, or press Enter"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.250.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></div></div>
+   <div class="track" id="track"><span>slide to answer →</span><div class="knob" id="knob" tabindex="0" role="button" aria-label="Slide to answer, or press Enter"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></div></div>
    <button class="btn" id="openNow">Open invitation ✨</button>
   </div>
  </div>
@@ -371,7 +371,7 @@ function answer(){if(done)return;done=true;clearInterval(ring);call.classList.ad
  let s=0;ct.textContent='00:00';talk.textContent='';
  ti=setInterval(()=>{s++;ct.textContent='00:'+String(s).padStart(2,'0');if(s<=lines.length)talk.textContent=lines.slice(0,s).join(' ');if(s===lines.length+2)openSite()},1100);
  talk.textContent=lines[0]}
-function openSite(){clearInterval(ti);call.classList.add('gone');document.body.classList.remove('locked');scrollTo(0,0);if(!on)play();
+function openSite(){clearInterval(ti);call.classList.add('gone');document.body.classList.remove('locked');scrollTo(0,0);
  burst(W/2,H/2,120,['#f6e3a8','#c2182f','#e8457a','#ffcf5a'],9*dpr)}
 $('#openNow').onclick=openSite;
 $('#again').onclick=()=>{done=false;stop();call.classList.remove('gone','on');$('#cst').textContent='Incoming video call…';ct.textContent='Wedding Invitation';$('#toast').textContent='';set(0);document.body.classList.add('locked');ringOn()};
