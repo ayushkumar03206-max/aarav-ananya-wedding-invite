@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aarav & Ananya Wedding</title>
+<meta name="description" content="Aarav & Ananya wedding invitation — 14 February 2027, Udaipur. A call-style premium e-invite by Brand Banao.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--m:#4a0d1c;--m2:#2a0610;--g:#d8b46a;--g2:#f6e3a8;--iv:#fbf4e6;--ink:#3a1a14;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{margin:0;background:var(--iv);color:var(--ink);font:18px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+body.locked{overflow:hidden;height:100vh}
+h1,h2{font-family:"Cinzel Decorative",serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+.sc{font-family:"Great Vibes",cursive;font-weight:400}
+.gold{background:linear-gradient(100deg,#a8803a 0%,#f6e3a8 25%,#c99a45 50%,#fff3c4 70%,#b88b3e 100%);background-size:250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:-250%}}
+.pg{min-height:100svh;scroll-snap-align:start;position:relative;overflow:hidden;display:grid;align-content:center;padding:70px 20px;text-align:center}
+.wrap{max-width:1000px;margin:auto;width:100%;position:relative;z-index:2}
+.rev{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}.in .rev,.rev.in{opacity:1;transform:none}
+.orn{width:180px;height:24px;margin:12px auto;display:block}
+.chip{display:inline-block;font:600 14px Inter,sans-serif;padding:6px 14px;border-radius:30px;margin:4px}
+.btn{display:inline-block;margin-top:16px;padding:13px 28px;border-radius:40px;background:linear-gradient(135deg,#f6e3a8,#c99a45);color:var(--m2);text-decoration:none;border:0;font:600 17px Inter,sans-serif;cursor:pointer;min-height:48px}
+.next{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:3;background:none;border:0;color:inherit;opacity:.7;font:14px Inter,sans-serif;cursor:pointer;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body class="locked">
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="gg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f6e3a8"/><stop offset=".5" stop-color="#c99a45"/><stop offset="1" stop-color="#8a6326"/></linearGradient>
+<symbol id="orn" viewBox="0 0 180 24"><path d="M0 12h66M114 12h66" stroke="url(#gg)" stroke-width="1.2"/><path d="M90 2c6 6 6 14 0 20-6-6-6-14 0-20z" fill="url(#gg)"/><circle cx="74" cy="12" r="3" fill="url(#gg)"/><circle cx="106" cy="12" r="3" fill="url(#gg)"/></symbol>
+</defs></svg>
+<canvas id="fx" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20"></canvas>
+
+<style>
+#call{position:fixed;inset:0;z-index:40;display:grid;place-items:center;color:#fff;background:radial-gradient(120% 80% at 50% 0%,#8d1226 0%,#4a0d1c 45%,#14030a 100%);transition:opacity .8s,transform .8s;font-family:Inter,sans-serif}
+#call.gone{opacity:0;transform:scale(1.1);pointer-events:none}
+.ph{width:min(390px,100%);height:min(780px,100%);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:46px 24px 38px;text-align:center}
+.ph small{opacity:.75;font-size:14px;letter-spacing:.04em}
+.ph h2{font-size:32px;margin:.35em 0 .15em;color:var(--g2)}
+#ctime{font-size:15px;opacity:.85;min-height:22px}
+.av{position:relative;width:140px;height:140px;margin:30px auto 0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d2384f,#8d1226 60%,#5a0a18);display:grid;place-items:center;box-shadow:0 0 0 4px #d8b46a,0 20px 50px #000a;animation:shake 1.6s infinite}
+.av .sc{font-size:56px;color:var(--g2)}
+.av::before,.av::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid #d8b46a99;animation:ring 1.8s infinite}
+.av::after{animation-delay:.9s}
+@keyframes ring{from{transform:scale(.85);opacity:1}to{transform:scale(1.55);opacity:0}}
+@keyframes shake{0%,40%,100%{transform:rotate(0)}5%,15%,25%{transform:rotate(-6deg)}10%,20%,30%{transform:rotate(6deg)}}
+.track{position:relative;width:100%;height:74px;border-radius:40px;background:#ffffff1c;overflow:hidden;touch-action:none;border:1px solid #d8b46a55}
+.track span{position:absolute;inset:0;display:grid;place-items:center;font-weight:600;background:linear-gradient(90deg,#fff4 0%,#f6e3a8 50%,#fff4 100%);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 2.2s linear infinite}
+@keyframes shine{to{background-position:-200%}}
+.knob{position:absolute;left:6px;top:6px;width:62px;height:62px;border-radius:50%;background:#22c55e;display:grid;place-items:center;cursor:grab;box-shadow:0 6px 18px #0007;animation:nudge 1.4s infinite}
+@keyframes nudge{50%{transform:translateX(12px)}}
+.knob.drag{animation:none}
+.acts{display:flex;gap:42px;justify-content:center;margin-bottom:18px;font-size:13px}
+.acts button{background:none;border:0;color:#fff;font:13px Inter,sans-serif;cursor:pointer;opacity:.85}
+.acts b{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 6px;border-radius:50%;background:#ffffff22;font-size:20px}
+#toast{min-height:22px;font-size:14px;color:var(--g2)}
+.wave{display:none;gap:5px;height:46px;align-items:center;justify-content:center}
+.wave i{width:5px;border-radius:3px;background:var(--g2);animation:wv .9s ease-in-out infinite alternate}
+@keyframes wv{from{height:8px}to{height:44px}}
+#talk{display:none;font-size:17px;line-height:1.5;max-width:310px;min-height:110px}
+#call.on .wave{display:flex}#call.on #talk{display:block}#call.on .track,#call.on .acts,#call.on #toast{display:none}
+#call.on .av{animation:none}#call.on .av::before,#call.on .av::after{display:none}
+#openNow{display:none}#call.on #openNow{display:inline-block}
+</style>
+<div id="call" role="dialog" aria-label="Incoming wedding invitation call">
+ <div class="ph">
+  <div><small id="cst">Incoming video call…</small><h2>Aarav &amp; Ananya 💍</h2><div id="ctime">Wedding Invitation</div>
+   <div class="av"><span class="sc">A&amp;A</span></div></div>
+  <div class="wave" id="wave"></div>
+  <p id="talk"></p>
+  <div style="width:100%">
+   <div class="acts"><button id="dec"><b style="background:#ef4444">✕</b>Decline</button><button id="rem"><b>⏰</b>Remind me</button></div>
+   <div id="toast"></div>
+   <div class="track" id="track"><span>slide to answer →</span><div class="knob" id="knob" tabindex="0" role="button" aria-label="Slide to answer, or press Enter"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.250.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></div></div>
+   <button class="btn" id="openNow">Open invitation ✨</button>
+  </div>
+ </div>
+</div>
+
+<style>
+#mus{position:fixed;right:14px;bottom:14px;z-index:25;width:50px;height:50px;border-radius:50%;border:1px solid var(--g);background:#2a0610dd;color:var(--g2);font-size:20px;cursor:pointer}
+#mus.on{animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+#dots{position:fixed;right:12px;top:50%;transform:translateY(-50%);z-index:25;display:flex;flex-direction:column;gap:10px}
+#dots a{width:10px;height:10px;border-radius:50%;background:#d8b46a66;border:1px solid #d8b46a;transition:.3s}
+#dots a.on{background:var(--g2);transform:scale(1.5);box-shadow:0 0 10px var(--g2)}
+</style>
+<button id="mus" aria-label="Music on/off">♪</button>
+<nav id="dots" aria-label="Pages"></nav>
+
+<style>
+#home{background:radial-gradient(ellipse at 50% 30%,#6b1527 0%,#4a0d1c 45%,#2a0610 100%);color:var(--iv)}
+.arch{width:min(400px,80vw);margin:0 auto 6px;display:block;filter:drop-shadow(0 20px 40px #0008)}
+#home h1{font-size:clamp(42px,10vw,90px)}
+#home h1 .sc{display:block;font-size:.55em;color:var(--g)}
+.date{margin-top:20px;font-size:19px;letter-spacing:.18em;border-block:1px solid #d8b46a88;display:inline-block;padding:8px 22px}
+.flame{transform-origin:50% 100%;animation:fl .9s ease-in-out infinite alternate}@keyframes fl{to{transform:scaleY(1.25) scaleX(.85)}}
+</style>
+<section class="pg" id="home" data-fx="gold" data-n="Home"><div class="wrap">
+ <svg class="arch rev" viewBox="0 0 400 300">
+  <path d="M30 300V140Q30 30 200 14 370 30 370 140v160" fill="none" stroke="url(#gg)" stroke-width="3"/>
+  <path d="M55 300V148Q55 58 200 42 345 58 345 148v152" fill="#ffffff08" stroke="url(#gg)"/>
+  <g fill="url(#gg)"><circle cx="200" cy="14" r="7"/><path d="M190 14l10-26 10 26z"/></g>
+  <g stroke="url(#gg)" stroke-width="1.4" fill="none"><path d="M120 300V170M280 300V170M110 170h180M110 170Q200 110 290 170"/><path d="M130 170q10 18 20 0q10 18 20 0q10 18 20 0q10 18 20 0q10 18 20 0q10 18 20 0q10 18 20 0q10 18 20 0"/></g>
+  <g id="dy"><path d="M84 286h28l-4 10H88z" fill="url(#gg)"/><path class="flame" d="M98 284c-6-8-2-16 0-22 2 6 6 14 0 22z" fill="#ffb648"/></g><use href="#dy" x="204"/>
+ </svg>
+ <div class="rev" style="font-size:15px;letter-spacing:.3em;color:var(--g)">॥ श्री गणेशाय नमः ॥</div>
+ <h1 class="rev"><span class="gold">Aarav</span><span class="sc">&amp;</span><span class="gold">Ananya</span></h1>
+ <p class="rev" style="font-style:italic;font-size:22px;color:var(--g2);margin:6px 0 0">#AaravKiAnanya — two hearts, one forever</p>
+ <div class="date rev">14 · FEBRUARY · 2027 · UDAIPUR</div>
+</div><button class="next">Scroll ↓</button></section>
+
+<style>
+#bless{background:linear-gradient(#fbf4e6,#f3dfc0)}
+#bless h2{font-size:clamp(28px,5vw,42px);color:var(--m)}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:540px;margin:20px auto 34px}
+.cd div{background:var(--m);color:var(--g2);border-radius:16px;padding:14px 4px;box-shadow:0 0 0 1px #d8b46a,0 10px 30px #4a0d1c44;font:12px Inter,sans-serif;letter-spacing:.12em}
+.cd b{display:block;font:700 clamp(26px,7vw,42px) "Cinzel Decorative",serif}
+.par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;margin-top:20px}
+.pc{padding:26px 18px;border:1px solid #d8b46a;border-radius:200px 200px 18px 18px;background:#fff9}
+.pc small{letter-spacing:.2em;color:#a8803a;font:600 12px Inter,sans-serif}.pc p{font-size:23px;margin:8px 0 0;font-weight:600}
+</style>
+<section class="pg" id="bless" data-fx="petals" data-n="Blessings"><div class="wrap">
+ <span class="sc rev" style="font-size:32px;color:#a8803a">Counting the moments</span>
+ <div class="cd rev" id="cd"><div><b>00</b>DAYS</div><div><b>00</b>HOURS</div><div><b>00</b>MINS</div><div><b>00</b>SECS</div></div>
+ <h2 class="rev">With the Blessings of</h2><svg class="orn rev"><use href="#orn"/></svg>
+ <div class="par">
+  <div class="pc rev"><small>GROOM'S PARENTS</small><p>Mr. Vikram &amp; Mrs. Kavita Malhotra</p></div>
+  <div class="pc rev"><small>BRIDE'S PARENTS</small><p>Mr. Sanjay &amp; Mrs. Neha Kapoor</p></div>
+ </div>
+ <p class="rev" style="font-style:italic;color:#7a4a3a">With the eternal blessings of our grandparents.</p>
+ <p style="font:12px Inter,sans-serif;opacity:.55">Sample names, dates and venues — replace with the real details.</p>
+</div><button class="next">Celebrations ↓</button></section>
+
+<style>
+.fn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;text-align:left}
+.fn .art{width:100%;max-width:420px;margin:auto;aspect-ratio:1}
+.fn h2{font-size:clamp(40px,7vw,68px)}
+.fn .no{font:600 13px Inter,sans-serif;letter-spacing:.25em;opacity:.8}
+.fn .when{font:600 17px Inter,sans-serif;margin:12px 0 4px}
+.fn p{font-size:20px;max-width:440px}
+.fn a.map{font:600 15px Inter,sans-serif;color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+@media(max-width:760px){.fn{grid-template-columns:1fr;text-align:center;gap:10px}.fn .art{max-width:280px}.fn p{margin-inline:auto}}
+</style>
+
+<style>
+#mehendi{background:radial-gradient(circle at 70% 40%,#2f6b3a,#143820 70%);color:#f1f7e8}
+#mehendi .sc{color:#b8e08c;font-size:34px}
+#mand path,#mand circle{fill:none;stroke:#b8e08c;stroke-width:1.2;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 3.5s ease}
+#mehendi.in #mand path,#mehendi.in #mand circle{stroke-dashoffset:0}
+#mand{animation:spin 60s linear infinite}
+.vine{position:absolute;width:260px;opacity:.25;fill:#b8e08c}
+</style>
+<section class="pg" id="mehendi" data-fx="leaves" data-n="Mehendi">
+ <svg class="vine" style="left:-60px;top:-40px" viewBox="0 0 100 100"><path d="M50 0c20 20 20 40 0 60C30 40 30 20 50 0z"/><path d="M80 30c10 15 5 30-10 35 0-15 0-25 10-35zM20 30c-10 15-5 30 10 35 0-15 0-25-10-35z"/></svg>
+ <div class="wrap fn">
+  <svg class="art rev" id="mand" viewBox="-100 -100 200 200"></svg>
+  <div class="rev"><div class="no">FUNCTION 01 · 🌿</div><span class="sc">rang laaye mehendi</span><h2>Mehendi</h2>
+   <div class="when">Friday, 12 Feb 2027 · 6:00 PM onwards</div>
+   <p>Henna, folk songs, chaat counters and a dinner under fairy lights. Come ready to get your hands painted!</p>
+   <span class="chip" style="background:#b8e08c;color:#143820">Dress code: Shades of green</span><br><br>
+   <a class="map" href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan">📍 Garden Lawn, The Leela Palace</a></div>
+ </div><button class="next">Next ↓</button></section>
+
+<style>
+#haldi{background:radial-gradient(circle at 50% 45%,#ffe27a,#ffbf1f 55%,#f08a00);color:#5a2a00}
+#haldi .rays{position:absolute;left:50%;top:42%;width:170vmax;height:170vmax;transform:translate(-50%,-50%);background:repeating-conic-gradient(#fff4 0 6deg,#fff0 6deg 18deg);animation:spin 40s linear infinite;z-index:0}
+#mari{width:min(300px,62vw);margin:0 auto;display:block;animation:spin 24s linear infinite;filter:drop-shadow(0 18px 30px #a0500055)}
+#haldi h2{font-size:clamp(46px,9vw,80px);color:#7a2e00}
+#haldi .sc{font-size:34px;color:#b34700}
+.splash{position:absolute;border-radius:50%;background:#ffd54a;opacity:0;z-index:1}
+#haldi.in .splash{animation:pop 3s ease-out infinite}
+@keyframes pop{0%{transform:scale(0);opacity:.9}70%{opacity:.5}100%{transform:scale(1);opacity:0}}
+</style>
+<section class="pg" id="haldi" data-fx="marigold" data-n="Haldi"><div class="rays"></div>
+ <div class="splash" style="width:200px;height:200px;left:6%;top:12%"></div><div class="splash" style="width:150px;height:150px;right:8%;bottom:16%;animation-delay:1.2s!important"></div>
+ <div class="wrap">
+  <svg id="mari" class="rev" viewBox="-100 -100 200 200"></svg>
+  <div class="rev"><div style="font:600 13px Inter,sans-serif;letter-spacing:.25em;margin-top:10px">FUNCTION 02 · 🌼</div>
+   <span class="sc">haldi ki rasam</span><h2>Haldi</h2>
+   <div style="font:600 17px Inter,sans-serif">Saturday, 13 Feb 2027 · 10:00 AM · followed by lunch</div>
+   <p style="font-size:20px;max-width:520px;margin:10px auto">Turmeric, laughter, dhol and a lot of happy mess. Wear clothes you don't mind getting yellow!</p>
+   <span class="chip" style="background:#7a2e00;color:#ffe27a">Dress code: Yellow</span>
+   <span class="chip" style="background:#fff8">📍 <a href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan" style="color:inherit">Poolside Terrace</a></span></div>
+ </div><button class="next">Next ↓</button></section>
+
+<style>
+#sangeet{background:radial-gradient(ellipse at 50% 100%,#5b21b6,#1e0b3a 60%,#0b0418);color:#f4eaff}
+.spot{position:absolute;top:-10%;width:60vmax;height:120vmax;background:conic-gradient(from 170deg at 50% 0,transparent 0deg,#f0abfc55 8deg,transparent 16deg);transform-origin:50% 0;z-index:0;mix-blend-mode:screen}
+.spot.a{left:-10%;animation:sw 5s ease-in-out infinite alternate}.spot.b{right:-10%;animation:sw 6s ease-in-out infinite alternate-reverse}
+@keyframes sw{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}
+#sangeet h2{font-size:clamp(46px,9vw,82px);background:linear-gradient(90deg,#f0abfc,#67e8f9,#fde047,#f0abfc);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 4s linear infinite}
+#sangeet .sc{font-size:34px;color:#f0abfc}
+.eq{display:flex;gap:6px;justify-content:center;align-items:flex-end;height:110px;margin:18px auto}
+.eq i{width:12px;border-radius:6px 6px 2px 2px;background:linear-gradient(#f0abfc,#7c3aed);animation:eqb .6s ease-in-out infinite alternate}
+@keyframes eqb{from{height:12px}to{height:100px}}
+.note{position:absolute;bottom:-40px;font-size:30px;color:#f0abfc;animation:up 7s linear infinite;z-index:1}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+</style>
+<section class="pg" id="sangeet" data-fx="confetti" data-n="Sangeet"><div class="spot a"></div><div class="spot b"></div>
+ <span class="note" style="left:10%">♪</span><span class="note" style="left:30%;animation-delay:2s">♫</span><span class="note" style="left:72%;animation-delay:4s">♪</span><span class="note" style="left:88%;animation-delay:1s">♬</span>
+ <div class="wrap">
+  <div class="rev"><div style="font:600 13px Inter,sans-serif;letter-spacing:.25em">FUNCTION 03 · 🎶</div><span class="sc">nachde saare</span><h2>Sangeet Night</h2></div>
+  <div class="eq rev" id="eq"></div>
+  <div class="rev"><div style="font:600 17px Inter,sans-serif">Saturday, 13 Feb 2027 · 7:30 PM onwards</div>
+   <p style="font-size:20px;max-width:540px;margin:10px auto">Ladkewale vs Ladkiwale dance-off, live DJ, open floor till late. Practise your steps!</p>
+   <span class="chip" style="background:#f0abfc;color:#1e0b3a">Dress code: Glam &amp; sparkle</span>
+   <span class="chip" style="border:1px solid #f0abfc">📍 <a href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan" style="color:inherit">Grand Ballroom</a></span></div>
+ </div><button class="next">Next ↓</button></section>
+
+<style>
+#baraat{background:linear-gradient(#0d0820,#3a0a1a 70%,#7a1f0c);color:#ffe9c7}
+.bulbs{position:absolute;left:0;right:0;display:flex;justify-content:space-around;z-index:1}
+.bulbs i{width:12px;height:12px;border-radius:50%;background:#ffcf5a;box-shadow:0 0 14px #ffcf5a;animation:blink 1.2s infinite}
+.bulbs i:nth-child(3n){background:#ff6b8a;box-shadow:0 0 14px #ff6b8a;animation-delay:.4s}.bulbs i:nth-child(3n+1){animation-delay:.8s}
+@keyframes blink{50%{opacity:.25}}
+.bulbs::before{content:"";position:absolute;left:0;right:0;top:5px;border-top:1px solid #d8b46a55}
+#baraat h2{font-size:clamp(42px,8vw,74px);color:#ffcf5a;text-shadow:0 0 30px #ff8a1f}
+#baraat .sc{font-size:34px;color:#ff9e5e}
+.gate{width:min(360px,74vw)}
+.dhol{display:inline-block;animation:beat .5s infinite}@keyframes beat{50%{transform:scale(1.15) rotate(-6deg)}}
+</style>
+<section class="pg" id="baraat" data-fx="fw" data-n="Baraat">
+ <div class="bulbs" style="top:22px" id="b1"></div>
+ <div class="wrap fn">
+  <div class="rev" style="order:2"><div class="no">FUNCTION 04 · <span class="dhol">🥁</span></div><span class="sc">dulhe raja aa gaye</span><h2>Baraat &amp; Varmala</h2>
+   <div class="when">Sunday, 14 Feb 2027 · 7:00 PM</div>
+   <p>Dhol, ghodi, fireworks and the grand entry — followed by the varmala on the royal stage.</p>
+   <span class="chip" style="background:#ffcf5a;color:#3a0a1a">Dress code: Royal Indian</span><br><br>
+   <a class="map" href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan">📍 Palace Main Gate</a></div>
+  <svg class="art gate rev" viewBox="0 0 300 300">
+   <path d="M40 300V120Q40 40 150 20 260 40 260 120v180" fill="#ffffff08" stroke="#ffcf5a" stroke-width="3"/>
+   <path d="M80 300V140Q80 80 150 66 220 80 220 140v160" fill="#ff8a1f18" stroke="#ffcf5a"/>
+   <g fill="#ffcf5a"><circle cx="150" cy="20" r="8"/><path d="M140 20l10-22 10 22z"/><rect x="30" y="290" width="240" height="10"/></g>
+   <g fill="#ff6b8a"><circle cx="100" cy="150" r="6"/><circle cx="125" cy="160" r="6"/><circle cx="150" cy="164" r="6"/><circle cx="175" cy="160" r="6"/><circle cx="200" cy="150" r="6"/></g>
+   <path d="M100 150Q150 180 200 150" fill="none" stroke="#2f7d4a" stroke-width="2"/>
+   <text x="150" y="240" text-anchor="middle" font-family="Great Vibes" font-size="42" fill="#ffcf5a">Swagat</text>
+  </svg>
+ </div><button class="next">Next ↓</button></section>
+
+<style>
+#pheras{background:radial-gradient(circle at 50% 55%,#9f1239,#4a0d1c 55%,#1a0409);color:var(--iv)}
+#pheras h2{font-size:clamp(44px,8vw,76px);color:var(--g2)}
+#pheras .sc{font-size:34px;color:#ffb648}
+.agni{width:min(230px,52vw);display:block;margin:6px auto}
+.agni .f{transform-origin:50% 100%;animation:fl .5s ease-in-out infinite alternate}
+.agni .f2{animation-duration:.7s;animation-delay:.2s}.agni .f3{animation-duration:.4s}
+.glow{position:absolute;left:50%;top:50%;width:520px;height:520px;transform:translate(-50%,-50%);background:radial-gradient(#ff9e3d55,transparent 65%);animation:gl 2s ease-in-out infinite alternate;z-index:0}
+@keyframes gl{to{opacity:.5;transform:translate(-50%,-50%) scale(1.15)}}
+.vows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;max-width:860px;margin:16px auto}
+.vows div{border:1px solid #d8b46a77;border-radius:14px;padding:10px;background:#0003;font-size:16px;opacity:0;transform:scale(.8);transition:.6s}
+.vows b{display:block;font:700 20px "Cinzel Decorative",serif;color:#ffb648}
+#pheras.in .vows div{opacity:1;transform:none}
+</style>
+<section class="pg" id="pheras" data-fx="embers" data-n="Pheras"><div class="glow"></div>
+ <div class="wrap">
+  <div class="rev"><div style="font:600 13px Inter,sans-serif;letter-spacing:.25em">FUNCTION 05 · 🔥</div><span class="sc">saat janam ka saath</span><h2>The Pheras</h2></div>
+  <svg class="agni rev" viewBox="0 0 200 170">
+   <path class="f" d="M100 120c-40-30-10-70 0-110 10 40 40 80 0 110z" fill="#ff7a1a"/>
+   <path class="f f2" d="M100 120c-26-22-8-50 0-78 8 28 26 56 0 78z" fill="#ffb648"/>
+   <path class="f f3" d="M100 120c-14-14-4-30 0-46 4 16 14 32 0 46z" fill="#fff1b8"/>
+   <path d="M30 120h140l-14 44H44z" fill="url(#gg)"/><path d="M20 120h160" stroke="#f6e3a8" stroke-width="4"/>
+  </svg>
+  <div style="font:600 17px Inter,sans-serif" class="rev">Sunday, 14 Feb 2027 · 9:30 PM · Lakeside Mandap</div>
+  <div class="vows" id="vows"></div>
+ </div><button class="next">Next ↓</button></section>
+
+<style>
+#rsvp{background:linear-gradient(#f3dfc0,#fbf4e6)}
+#rsvp h2{font-size:clamp(28px,5vw,42px);color:var(--m)}
+form{max-width:560px;margin:20px auto 0;text-align:left;background:#fff;border-radius:24px;padding:26px;box-shadow:0 20px 50px #4a0d1c22}
+label.q{display:block;font-weight:600;color:var(--m);margin:16px 0 8px;font-size:19px}
+input,textarea{width:100%;font:16px Inter,sans-serif;padding:13px 14px;border:1px solid #d8b46a;border-radius:12px;background:var(--iv)}
+input:focus,textarea:focus,.ch label:focus-within{outline:2px solid var(--m);outline-offset:2px}
+.ch{display:flex;flex-wrap:wrap;gap:10px}.ch label{flex:1 1 130px;cursor:pointer}
+.ch input{position:absolute;opacity:0;width:1px}
+.ch span{display:block;text-align:center;padding:12px;border-radius:14px;border:1px solid #d8b46a;transition:.25s;font:15px Inter,sans-serif}
+.ch input:checked+span{background:var(--m);color:var(--g2);transform:scale(1.04)}
+#done{display:none;padding:20px}
+.vcard{display:inline-block;background:var(--m);color:var(--iv);border-radius:20px;padding:18px 26px;margin-top:10px;box-shadow:0 0 0 1px var(--g)}
+</style>
+<section class="pg" id="rsvp" data-fx="petals" data-n="RSVP"><div class="wrap">
+ <div class="vcard rev">🏰 <b>The Leela Palace Gardens</b>, Udaipur<br><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan">📍 Navigate to Venue</a></div>
+ <h2 class="rev" style="margin-top:30px">Celebrate With Us</h2><svg class="orn"><use href="#orn"/></svg>
+ <p style="margin:0">Kindly respond by 31 January 2027</p>
+ <form id="rf" class="rev">
+  <label class="q" for="nm">Your name</label><input id="nm" required placeholder="Full name">
+  <label class="q">Will you join us?</label>
+  <div class="ch"><label><input type="radio" name="a" value="yes" required><span>💛 Joyfully accept</span></label><label><input type="radio" name="a" value="no"><span>🙏 Regretfully decline</span></label></div>
+  <label class="q">Guess: who cries first at the vidaai?</label>
+  <div class="ch"><label><input type="radio" name="g"><span>Aarav 😢</span></label><label><input type="radio" name="g"><span>Ananya 🥹</span></label><label><input type="radio" name="g"><span>Both!</span></label></div>
+  <label class="q">Your wedding mood</label>
+  <div class="ch"><label><input type="radio" name="m"><span>🍛 Food</span></label><label><input type="radio" name="m"><span>💃 Dance</span></label><label><input type="radio" name="m"><span>✨ All of it</span></label></div>
+  <label class="q" for="nt">Leave a blessing</label><textarea id="nt" rows="2" placeholder="Your wishes…"></textarea>
+  <div style="text-align:center"><button class="btn" type="submit">Send Love 💌</button></div>
+ </form>
+ <div id="done"><span class="sc gold" style="font-size:54px">Thank you!</span><p id="dmsg"></p></div>
+</div></section>
+
+<section class="pg" id="end" data-fx="gold" data-n="Thank you" style="background:radial-gradient(ellipse at 50% 100%,#6b1527,#2a0610);color:var(--iv)"><div class="wrap">
+ <span class="sc gold rev" style="font-size:clamp(46px,9vw,76px)">With Love &amp; Blessings</span><svg class="orn rev"><use href="#orn"/></svg>
+ <p class="rev" style="font-size:21px;max-width:600px;margin:auto">Your presence is the greatest gift. We can't wait to celebrate with you!</p>
+ <p class="rev" style="color:var(--g)">— The Malhotra &amp; Kapoor Families</p>
+ <button class="btn rev" id="again">📞 Replay the call</button>
+ <p style="font:12px Inter,sans-serif;opacity:.5;margin-top:40px">Sample invitation · Designed by Brand Banao</p>
+</div></section>
+
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let m='';for(let r=0;r<3;r++){const n=[8,12,16][r],R=[30,58,84][r];for(let i=0;i<n;i++){const a=360/n*i;m+=`<path pathLength="1" transform="rotate(${a})" d="M0 ${-R+22}C${10+r*3} ${-R+12} ${8+r*2} ${-R} 0 ${-R-8}C${-8-r*2} ${-R} ${-10-r*3} ${-R+12} 0 ${-R+22}z"/>`}m+=`<circle pathLength="1" r="${R+10}"/>`}
+$('#mand').innerHTML=m+'<circle pathLength="1" r="12"/><circle pathLength="1" r="5"/>';
+let k='';[[16,92,'#f08a00'],[16,72,'#ff9f1c'],[12,50,'#ffbf00'],[10,30,'#ffd54a']].forEach(([n,R,c],j)=>{for(let i=0;i<n;i++)k+=`<ellipse transform="rotate(${360/n*i+j*11})" cx="0" cy="${-R/2}" rx="${R/5}" ry="${R/2}" fill="${c}" stroke="#b34700" stroke-width=".6"/>`});
+$('#mari').innerHTML=k+'<circle r="12" fill="#7a2e00"/>';
+$('#eq').innerHTML=Array.from({length:18},(_,i)=>`<i style="animation-duration:${(.35+((i*37)%9)/18).toFixed(2)}s;animation-delay:${(i%5)*.08}s"></i>`).join('');
+$('#b1').innerHTML='<i></i>'.repeat(14);
+$('#wave').innerHTML=Array.from({length:12},(_,i)=>`<i style="animation-delay:${i*.07}s"></i>`).join('');
+const V=["Nourish each other","Grow in strength","Share in prosperity","Respect & trust","Raise a family","Live in harmony","Stay friends forever"];
+$('#vows').innerHTML=V.map((v,i)=>`<div style="transition-delay:${.4+i*.25}s"><b>${i+1}</b>${v}</div>`).join('');
+
+const P=$$('.pg');let mode='gold';
+$('#dots').innerHTML=P.map(p=>`<a href="#${p.id}" title="${p.dataset.n}" aria-label="${p.dataset.n}"></a>`).join('');
+const D=$$('#dots a');
+$$('.next').forEach(b=>b.onclick=()=>{const s=b.closest('.pg').nextElementSibling;s&&s.scrollIntoView({behavior:'smooth'})});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.intersectionRatio>.45){mode=e.target.dataset.fx;D.forEach((d,i)=>d.classList.toggle('on',P[i]===e.target))}}}),{threshold:[.2,.5]});
+P.forEach(p=>io.observe(p));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target)}}),{threshold:.1});
+$$('.rev').forEach(r=>io2.observe(r));
+
+const T=new Date(2027,1,14,19,0,0),cb=$$('#cd b');
+const tick=()=>{const d=Math.max(0,T-new Date());[d/864e5,d/36e5%24,d/6e4%60,d/1e3%60].forEach((n,i)=>cb[i].textContent=String(Math.floor(n)).padStart(2,'0'))};tick();setInterval(tick,1000);
+
+const FX={gold:{c:['#f6e3a8','#fff3c4'],s:'dot'},petals:{c:['#c2182f','#e8457a','#f28c28'],s:'petal'},leaves:{c:['#7bbf5a','#3f8f4f','#b8e08c'],s:'leaf'},marigold:{c:['#ff7b00','#ff9f1c','#ffbf00'],s:'petal'},confetti:{c:['#f0abfc','#67e8f9','#fde047','#a78bfa'],s:'rect'},embers:{c:['#ffb648','#ff7a1a','#ffe08a'],s:'dot',up:1},fw:{c:['#ffcf5a','#ff6b8a','#67e8f9','#b8e08c','#fff'],s:'dot',fw:1}};
+const cv=$('#fx'),cx=cv.getContext('2d'),dpr=Math.min(2,devicePixelRatio||1);let W,H,A=[],fr=0;
+const rs=()=>{W=cv.width=innerWidth*dpr;H=cv.height=innerHeight*dpr};rs();addEventListener('resize',rs);
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=a=>a[Math.random()*a.length|0];
+function amb(f){return{x:Math.random()*W,y:f.up?H+10:-20,vx:(Math.random()-.5)*.8,vy:f.up?-(Math.random()*1.4+.7):Math.random()*1.1+.6,r:(Math.random()*5+4)*dpr,a:Math.random()*6,va:(Math.random()-.5)*.08,c:R(f.c),s:f.s,l:1,g:0}}
+function burst(x,y,n,cols,sp){for(let i=0;i<n;i++){const t=Math.random()*6.28,v=Math.random()*sp+1;A.push({x,y,vx:Math.cos(t)*v,vy:Math.sin(t)*v,r:(Math.random()*3+2)*dpr,a:0,va:.1,c:R(cols),s:'dot',l:1,g:.06,d:.012})}}
+function loop(){cx.clearRect(0,0,W,H);fr++;const f=FX[mode]||FX.gold;
+ if(!red){if(A.filter(p=>!p.g).length<42&&Math.random()<.2)A.push(amb(f));if(f.fw&&fr%55===0)burst(W*(.15+Math.random()*.7),H*(.12+Math.random()*.3),60,[R(f.c),R(f.c)],5*dpr)}
+ A=A.filter(p=>p.l>0&&p.y<H+40&&p.y>-60);
+ for(const p of A){p.vy+=p.g;p.x+=p.vx+(p.g?0:Math.sin(p.a)*.5);p.y+=p.g?p.vy:p.vy*dpr;p.a+=p.va;if(p.d)p.l-=p.d;
+  cx.save();cx.globalAlpha=Math.max(0,Math.min(1,p.l));cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;
+  if(p.s==='petal'){cx.beginPath();cx.ellipse(0,0,p.r*.6,p.r,0,0,7);cx.fill()}
+  else if(p.s==='leaf'){cx.beginPath();cx.ellipse(0,0,p.r*.4,p.r*1.1,0,0,7);cx.fill();cx.strokeStyle='#143820';cx.lineWidth=dpr;cx.beginPath();cx.moveTo(0,-p.r);cx.lineTo(0,p.r);cx.stroke()}
+  else if(p.s==='rect'){cx.fillRect(-p.r/2,-p.r/4,p.r,p.r/2)}
+  else{cx.shadowColor=p.c;cx.shadowBlur=12*dpr;cx.beginPath();cx.arc(0,0,p.r*.4,0,7);cx.fill()}
+  cx.restore()}
+ requestAnimationFrame(loop)}
+loop();
+
+let ac=null,on=false,tm=null,dr=null,ni=0;const mb=$('#mus');
+const N=[261.6,293.7,329.6,392,440,392,329.6,293.7,261.6,329.6,392,523.3];
+function tone(f,t,v,d){const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.04);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d+.1)}
+function actx(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();return ac}
+function play(){try{actx();dr=ac.createOscillator();const g=ac.createGain();g.gain.value=.025;dr.frequency.value=130.8;dr.connect(g);g.connect(ac.destination);dr.start();tm=setInterval(()=>tone(N[ni++%N.length],ac.currentTime,.07,1.5),520);on=true;mb.classList.add('on')}catch(e){}}
+function stop(){clearInterval(tm);try{dr&&dr.stop()}catch(e){}on=false;mb.classList.remove('on')}
+mb.onclick=()=>on?stop():play();
+
+const call=$('#call'),knob=$('#knob'),track=$('#track'),ct=$('#ctime'),talk=$('#talk');
+let sx=0,x=0,drag=false,ti=null,ring=null,done=false;
+function ringOn(){try{actx();ring=setInterval(()=>{const t=ac.currentTime;[0,.25].forEach(o=>{tone(880,t+o,.06,.2);tone(1100,t+o+.1,.05,.18)})},1800)}catch(e){}}
+call.addEventListener('pointerdown',()=>{if(!ring&&!done)ringOn()},{once:true});
+const mx=()=>track.clientWidth-74,set=v=>{x=Math.max(0,Math.min(v,mx()));knob.style.transform=`translateX(${x}px)`};
+knob.addEventListener('pointerdown',e=>{drag=true;sx=e.clientX-x;knob.classList.add('drag');knob.setPointerCapture(e.pointerId)});
+knob.addEventListener('pointermove',e=>drag&&set(e.clientX-sx));
+const up=()=>{if(!drag)return;drag=false;knob.classList.remove('drag');x>mx()*.78?answer():(knob.style.transition='transform .3s',set(0),setTimeout(()=>knob.style.transition='',300))};
+knob.addEventListener('pointerup',up);knob.addEventListener('pointercancel',up);
+knob.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();answer()}});
+$('#dec').onclick=()=>{$('#toast').textContent='Arre! Shaadi ka call cut nahi karte 😄 Swipe karo!';track.animate([{transform:'translateX(0)'},{transform:'translateX(-10px)'},{transform:'translateX(10px)'},{transform:'translateX(0)'}],{duration:400,iterations:2})};
+$('#rem').onclick=()=>{$('#toast').textContent='Reminder: 14 Feb 2027 — mark your calendar! 📅'};
+const lines=["Hello! 👋 Hum Aarav aur Ananya bol rahe hain…","Hum shaadi kar rahe hain! 💍","Aur aapke bina ye celebration adhoora hai.","Toh suniye — aapko dil se invite hai! ✨"];
+function answer(){if(done)return;done=true;clearInterval(ring);call.classList.add('on');$('#cst').textContent='Connected';
+ let s=0;ct.textContent='00:00';talk.textContent='';
+ ti=setInterval(()=>{s++;ct.textContent='00:'+String(s).padStart(2,'0');if(s<=lines.length)talk.textContent=lines.slice(0,s).join(' ');if(s===lines.length+2)openSite()},1100);
+ talk.textContent=lines[0]}
+function openSite(){clearInterval(ti);call.classList.add('gone');document.body.classList.remove('locked');scrollTo(0,0);if(!on)play();
+ burst(W/2,H/2,120,['#f6e3a8','#c2182f','#e8457a','#ffcf5a'],9*dpr)}
+$('#openNow').onclick=openSite;
+$('#again').onclick=()=>{done=false;stop();call.classList.remove('gone','on');$('#cst').textContent='Incoming video call…';ct.textContent='Wedding Invitation';$('#toast').textContent='';set(0);document.body.classList.add('locked');ringOn()};
+
+$('#rf').addEventListener('submit',e=>{e.preventDefault();const f=e.target,n=f.nm.value.trim(),y=f.a.value==='yes';f.style.display='none';$('#done').style.display='block';
+ $('#dmsg').textContent=y?`${n}, we can't wait to see you in Udaipur! 💛`:`${n}, we'll miss you — thank you for your blessings. 🙏`;
+ burst(W/2,H*.4,90,['#f6e3a8','#c2182f','#e8457a'],8*dpr)});
+}</script>
+</body></html>
